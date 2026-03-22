@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "created_at_utc": "2026-03-18T12:00:34.976560+00:00",
+  "source_dir": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu",
+  "output_dir": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models",
+  "model_type": "ImageSequenceModel",
+  "encoder_type": "ResNet34Encoder",
+  "models": [
+    {
+      "name": "Xu11b",
+      "seq_len": 1,
+      "horizon": 1,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu11b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu11b_state_dict.pt",
+      "sha256": "de463b782a122a331242d07e08691c719250a914ae65bb9bf423496761719627"
+    },
+    {
+      "name": "Xu12b",
+      "seq_len": 1,
+      "horizon": 2,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu12b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu12b_state_dict.pt",
+      "sha256": "6db66d5dc20c62689182b43171c260b6efdcb1af4633d2f22ccb3473b68a327f"
+    },
+    {
+      "name": "Xu13b",
+      "seq_len": 1,
+      "horizon": 3,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu13b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu13b_state_dict.pt",
+      "sha256": "95b037260884b828b342833848bfed9946ec3910797f80fa302149ab17c1c06c"
+    },
+    {
+      "name": "Xu14b",
+      "seq_len": 1,
+      "horizon": 4,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu14b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu14b_state_dict.pt",
+      "sha256": "7432bfb9d71110b9b7aff810cf08f4eed26e8a5246012dd4401b487801dbf943"
+    },
+    {
+      "name": "Xu15b",
+      "seq_len": 1,
+      "horizon": 5,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu15b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu15b_state_dict.pt",
+      "sha256": "5c575a54fd8ec5cd13df5870104e29402c77d5603c40c49a7ace35ee830eba1f"
+    },
+    {
+      "name": "Xu21b",
+      "seq_len": 2,
+      "horizon": 1,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu21b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu21b_state_dict.pt",
+      "sha256": "aacb44b9464ac4a8f7c06231f6a6f7f463ba043959f2d647ef9d543f64fbfa44"
+    },
+    {
+      "name": "Xu22b",
+      "seq_len": 2,
+      "horizon": 2,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu22b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu22b_state_dict.pt",
+      "sha256": "0e2906ad7a2994bd2a06664180977c1941cedb3eaa680e42077735b12333be4d"
+    },
+    {
+      "name": "Xu23b",
+      "seq_len": 2,
+      "horizon": 3,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu23b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu23b_state_dict.pt",
+      "sha256": "fa2b6dd2dd4e44352aabd166bd2bf5a1454f582c2eaeac206975614b13a89ea4"
+    },
+    {
+      "name": "Xu24b",
+      "seq_len": 2,
+      "horizon": 4,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu24b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu24b_state_dict.pt",
+      "sha256": "abea734ea97bff6e37e38e41205250b73e33f6cd7b6292b27a5a6a7c8f5fd079"
+    },
+    {
+      "name": "Xu31b",
+      "seq_len": 3,
+      "horizon": 1,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu31b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu31b_state_dict.pt",
+      "sha256": "ed0918f3d25936ee35fa02c23486c4759b720af19db5100ff69b5734c4910dd1"
+    },
+    {
+      "name": "Xu32b",
+      "seq_len": 3,
+      "horizon": 2,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu32b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu32b_state_dict.pt",
+      "sha256": "480476035af4a0675b26de04209c6c8b4c0c4d1e4b8774fd6174bc94f1821820"
+    },
+    {
+      "name": "Xu33b",
+      "seq_len": 3,
+      "horizon": 3,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu33b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu33b_state_dict.pt",
+      "sha256": "7f9177d6beb22d93253420d8c6ef96de14c4e0718f1cf0883bb6fecd62cc9f76"
+    },
+    {
+      "name": "Xu41b",
+      "seq_len": 4,
+      "horizon": 1,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu41b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu41b_state_dict.pt",
+      "sha256": "f011d60f23237635f3cee30b0eaaa5d83c070755d6157b775aae3bbad54b9f39"
+    },
+    {
+      "name": "Xu42b",
+      "seq_len": 4,
+      "horizon": 2,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu42b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu42b_state_dict.pt",
+      "sha256": "cd82102e90a85a979419eb80c7843202a431f764deffb73b95107918cff20ef4"
+    },
+    {
+      "name": "Xu51b",
+      "seq_len": 5,
+      "horizon": 1,
+      "hidden_size": 256,
+      "output_size": 1,
+      "source_checkpoint": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/Xu/Xu51b.pth",
+      "state_dict": "/Users/liuruixi/Documents/Code/Myopia-prediction-model/myopia_app/models/Xu51b_state_dict.pt",
+      "sha256": "d513e305abced455048bb6156b8fbb992f25d01d1ea32db171e9bfd62947835c"
+    }
+  ]
+}
